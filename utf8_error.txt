@@ -1,0 +1,178 @@
+﻿
+> goal-tracker@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.6 (Turbopack)
+- Environments: .env
+
+  Creating an optimized production build ...
+npm : 
+At line:1 char:1
++ npm run build > 
+build_error.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (:  
+  String) [], RemoteExc   
+ eption
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+> Build error occurred
+Error: Turbopack build 
+failed with 3 errors:
+./src/components/CheckinSe
+ction.tsx:1:10
+You're importing a module 
+that depends on 
+`useState` into a React 
+Server Component module. 
+This API is only 
+available in Client 
+Components. To fix, mark 
+the file (or its parent) 
+with the `"use client"` 
+directive.
+    Learn more: https://ne
+xtjs.org/docs/app/api-refe
+rence/directives/use-clien
+t
+[31m[1m>[0m [90m1 
+|[0m [36mimport[0m { 
+useState } [36mfrom[0m 
+[32m"react"[0m;
+  [90m  |[0m          
+[31m[1m^^^^^^^^[0m
+  [90m2 |[0m 
+[36mimport[0m { 
+[33mSave[0m, 
+[33mCalendar[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m3 |[0m
+  [90m4 |[0m 
+[36mexport[0m 
+[36mfunction[0m 
+[33mCheckinSection[0m({ 
+goals, role }: { goals: 
+any[], role: string }) {
+
+Ecmascript file had an 
+error
+
+Import trace:
+  Server Component:
+    ./src/components/Check
+inSection.tsx
+    ./src/components/Manag
+erDashboard.tsx
+    ./src/app/page.tsx
+
+
+./src/components/EmployeeD
+ashboard.tsx:1:10
+You're importing a module 
+that depends on 
+`useState` into a React 
+Server Component module. 
+This API is only 
+available in Client 
+Components. To fix, mark 
+the file (or its parent) 
+with the `"use client"` 
+directive.
+    Learn more: https://ne
+xtjs.org/docs/app/api-refe
+rence/directives/use-clien
+t
+[31m[1m>[0m [90m1 
+|[0m [36mimport[0m { 
+useState } [36mfrom[0m 
+[32m"react"[0m;
+  [90m  |[0m          
+[31m[1m^^^^^^^^[0m
+  [90m2 |[0m 
+[36mimport[0m { 
+[33mPlusCircle[0m, 
+[33mSend[0m, 
+[33mCheckCircle[0m, 
+[33mAlertTriangle[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m3 |[0m 
+[36mimport[0m { 
+[33mCheckinSection[0m } 
+[36mfrom[0m [32m"./Chec
+kinSection"[0m;
+  [90m4 |[0m
+
+Ecmascript file had an 
+error
+
+Import trace:
+  Server Component:
+    ./src/components/Emplo
+yeeDashboard.tsx
+    ./src/app/page.tsx
+
+
+./src/components/ManagerDa
+shboard.tsx:1:10
+You're importing a module 
+that depends on 
+`useState` into a React 
+Server Component module. 
+This API is only 
+available in Client 
+Components. To fix, mark 
+the file (or its parent) 
+with the `"use client"` 
+directive.
+    Learn more: https://ne
+xtjs.org/docs/app/api-refe
+rence/directives/use-clien
+t
+[31m[1m>[0m [90m1 
+|[0m [36mimport[0m { 
+useState } [36mfrom[0m 
+[32m"react"[0m;
+  [90m  |[0m          
+[31m[1m^^^^^^^^[0m
+  [90m2 |[0m 
+[36mimport[0m { 
+[33mCheck[0m, 
+[33mEdit2[0m, 
+[33mX[0m, 
+[33mChevronRight[0m, 
+[33mMessageSquare[0m } 
+[36mfrom[0m 
+[32m"lucide-react"[0m;
+  [90m3 |[0m 
+[36mimport[0m { 
+[33mCheckinSection[0m } 
+[36mfrom[0m [32m"./Chec
+kinSection"[0m;
+  [90m4 |[0m
+
+Ecmascript file had an 
+error
+
+Import trace:
+  Server Component:
+    ./src/components/Manag
+erDashboard.tsx
+    ./src/app/page.tsx
+
+
+    at <unknown> (./src/co
+mponents/CheckinSection.ts
+x:1:10)
+    at <unknown> (./src/co
+mponents/EmployeeDashboard
+.tsx:1:10)
+    at <unknown> (./src/co
+mponents/ManagerDashboard.
+tsx:1:10)
+
